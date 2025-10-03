@@ -1,1 +1,1 @@
-console('test')
+console.log('hello test')
